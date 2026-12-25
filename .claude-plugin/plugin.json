@@ -1,0 +1,25 @@
+{
+  "name": "repliv-marketing",
+  "displayName": "Repliv Marketing",
+  "version": "1.0.0",
+  "description": "Run a store's email and WhatsApp marketing in Repliv Marketing: campaigns, flows, segments, the WhatsApp inbox and reports. Anything that reaches customers waits for the owner's approval.",
+  "author": {
+    "name": "Visumono LLC",
+    "email": "info@visumono.com",
+    "url": "https://mail.repliv.co"
+  },
+  "homepage": "https://mail.repliv.co/ai",
+  "privacyPolicyUrl": "https://mail.repliv.co/privacy",
+  "repository": "https://github.com/berkbaskurt/repliv-marketing-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email marketing",
+    "whatsapp",
+    "ecommerce",
+    "shopify",
+    "campaigns",
+    "flows",
+    "segments",
+    "marketing"
+  ]
+}

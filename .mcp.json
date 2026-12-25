@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "repliv-marketing": {
+      "type": "http",
+      "url": "https://mail.repliv.co/mail/mcp"
+    }
+  }
+}
