@@ -17,7 +17,7 @@ Repliv Marketing is the email and WhatsApp marketing app for online stores: cont
 
 ## You approve what reaches customers
 
-Read tools change nothing, and drafts reach no customer. Anything that reaches customers, uses sending quota, changes what is running or deletes data is created as a proposal. Open **Developer → AI assistant** in the Repliv Marketing panel, click **Show what will be sent**, then **Approve**, or type the 6-digit code shown there into the chat.
+Read tools change nothing, and drafts reach no customer. Anything that reaches customers, uses sending quota, changes what is running or deletes data is created as a proposal. Open **Developer → AI assistant** in the Repliv Marketing panel, click **Show what will be sent**, then **Approve**. Approval is given only there.
 
 The workspace owner can turn on **Run without approval** for an assistant that works on its own. It is off by default and needs its own box on the consent screen. Deleting always waits for approval, and a campaign run this way starts at least 10 minutes later so it can still be cancelled.
 

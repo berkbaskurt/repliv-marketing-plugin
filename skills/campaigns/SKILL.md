@@ -15,7 +15,7 @@ A campaign is a one-off message to a list or segment. You prepare it as a draft;
 4. **Write and save.** `save_campaign_draft` with the audience, subject, preview text and design. It returns `would_reach_now` and `warnings`. Nothing is scheduled.
 5. **Show it.** `send_test_email` sends the design only to the connected user's own sign-in address. Ask the user to look at it.
 6. **Propose.** After the user says yes, call `propose_send_campaign` with `send_at` (an ISO 8601 time with time zone, or `now`). Read the summary back: audience, how many people, when, subject.
-7. **Approval.** Tell the user to open Developer → AI assistant in the Repliv Marketing panel, click "Show what will be sent", then Approve, or to type the 6-digit code shown there. Call `confirm_proposal` only with a code the user typed in this conversation for this proposal. Never guess a code.
+7. **Approval.** Tell the user to open Developer → AI assistant in the Repliv Marketing panel, click "Show what will be sent", then Approve. Approval is given only there: never ask the user to type a code into the chat. `list_proposals` shows when it was approved.
 
 ## Rules
 
